@@ -26,5 +26,5 @@ fn main() {
     //prime_number_check::run();
     //while_loop::run();
     //array_learning::run();
-    frequency_using_map::run();
+    // frequency_using_map::run();
 }
