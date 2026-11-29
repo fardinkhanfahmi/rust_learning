@@ -26,8 +26,7 @@
 // mod mutable_reference;
 // mod important_example_of_mutable_reference;
 // mod slice_importance;
-// mod slice;
-// mod struct3;
+// mod slice;;
 mod struct_example_4;
 fn main() {
     //guessing_game::run();
