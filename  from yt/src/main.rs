@@ -27,7 +27,10 @@
 // mod important_example_of_mutable_reference;
 // mod slice_importance;
 // mod slice;;
-mod struct_example_4;
+// mod struct_example_4;
+// mod struct_example_6;
+// mod unit_like_structs;
+mod defining_and_instantiating_structs1;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -58,5 +61,8 @@ fn main() {
     // slice_importance::run();
     // slice::run();
     // struct3::run();
-    struct_example_4::run();
+    // struct_example_4::run();
+    // struct_example_6::run();
+    // unit_like_structs::run();
+    defining_and_instantiating_structs1::run();
 }
