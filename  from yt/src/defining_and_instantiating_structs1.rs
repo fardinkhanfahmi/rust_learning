@@ -11,7 +11,7 @@ pub fn run()
   let area=calculate_area(rect);
   println!("The area {area}");
 }
-fn calculate_area()->u32
+fn calculate_area(rect:Rectangle)->u32
 {
    rect.width*rect.height
 }
