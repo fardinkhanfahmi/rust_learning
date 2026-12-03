@@ -8,10 +8,10 @@ pub fn run()
     width:32,
     height:50,
   };
-  let area=calculate_area(rect);
-  println!("The area {area}");
+  let area=calculate_area(&rect);
+  println!("The area of the rectangle is {area} and width is {}",rect.width);
 }
-fn calculate_area(rect:Rectangle)->u32
+fn calculate_area(rect:&Rectangle)->u32
 {
    rect.width*rect.height
 }
