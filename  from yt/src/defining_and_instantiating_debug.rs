@@ -9,7 +9,8 @@ pub fn run()
         width:32,
         height:60,
     };
-    let area=calculate_area(&rect);
+    let area=dbg!(calculate_area(&rect));
+    dbg!(&rect);
     println!("The area is {:#?} is {area}",rect);
 }
 fn calculate_area(Rect:&Rectangle)->u32{
