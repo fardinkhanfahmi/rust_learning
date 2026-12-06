@@ -31,7 +31,8 @@
 // mod struct_example_6;
 // mod unit_like_structs;
 // mod defining_and_instantiating_structs1;
-mod defining_and_instantiating_debug;
+// mod defining_and_instantiating_debug;
+mod method_syntax;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -66,5 +67,6 @@ fn main() {
     // struct_example_6::run();
     // unit_like_structs::run();
     //defining_and_instantiating_structs1::run();
-    defining_and_instantiating_debug::run();
+    // defining_and_instantiating_debug::run();
+    method_syntax::run();
 }
