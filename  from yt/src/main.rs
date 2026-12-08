@@ -68,5 +68,5 @@ fn main() {
     // unit_like_structs::run();
     //defining_and_instantiating_structs1::run();
     // defining_and_instantiating_debug::run();
-    method_syntax::run();
+    // method_syntax::run();
 }
