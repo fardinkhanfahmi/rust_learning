@@ -33,7 +33,9 @@
 // mod defining_and_instantiating_structs1;
 // mod defining_and_instantiating_debug;
 // mod method_syntax_2;
-mod enum_from_gpt;
+// mod enum_from_gpt;
+// mod enum_gpt_example_2;
+mod enum_gpt_example_3;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -70,5 +72,6 @@ fn main() {
     //defining_and_instantiating_structs1::run();
     // defining_and_instantiating_debug::run();
     //// method_syntax_2::run();
-    enum_from_gpt::run();
+    // enum_from_gpt::run();
+    enum_gpt_example_3::run();
 }
