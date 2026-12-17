@@ -37,7 +37,8 @@
 // mod enum_gpt_example_2;
 // mod enum_gpt_example_3;
 // mod enum_prctise;
-mod enum_gpt_example_4;
+// mod enum_gpt_example_4;
+mod enum_pracise_2;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -77,5 +78,6 @@ fn main() {
     // enum_from_gpt::run();
     // enum_gpt_example_3::run();
     // enum_prctise::run();
-    enum_gpt_example_4::run();
+    // enum_gpt_example_4::run();
+    enum_pracise_2::run();
 }
