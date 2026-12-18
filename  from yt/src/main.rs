@@ -79,5 +79,5 @@ fn main() {
     // enum_gpt_example_3::run();
     // enum_prctise::run();
     // enum_gpt_example_4::run();
-    enum_pracise_2::run();
+    // enum_pracise_2::run();
 }
