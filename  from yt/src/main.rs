@@ -81,5 +81,15 @@ fn main() {
     // enum_prctise::run();
     // enum_gpt_example_4::run();
     // enum_pracise_2::run();
-    option_enum::run();
+    // option_enum::run();
+    let y ={
+        let x=3;
+        x+1
+    };
+    let z ={
+        let x=3;
+        x+1;
+        9
+    };
+    println!("{}  {}", y, z);
 }
