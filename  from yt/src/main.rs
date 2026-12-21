@@ -39,7 +39,9 @@
 // mod enum_prctise;
 // mod enum_gpt_example_4;
 // mod enum_pracise_2;
-mod option_enum;
+// mod option_enum;
+// mod enum_error_handling;
+mod prob_4_enum_using_array;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -82,14 +84,6 @@ fn main() {
     // enum_gpt_example_4::run();
     // enum_pracise_2::run();
     // option_enum::run();
-    let y ={
-        let x=3;
-        x+1
-    };
-    let z ={
-        let x=3;
-        x+1;
-        9
-    };
-    println!("{}  {}", y, z);
+    // enum_error_handling::run();
+    prob_4_enum_using_array::run();
 }
