@@ -41,7 +41,8 @@
 // mod enum_pracise_2;
 // mod option_enum;
 // mod enum_error_handling;
-mod prob_4_enum_using_array;
+// mod prob_4_enum_using_array;
+mod prob_1;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -85,5 +86,6 @@ fn main() {
     // enum_pracise_2::run();
     // option_enum::run();
     // enum_error_handling::run();
-    prob_4_enum_using_array::run();
+    // prob_4_enum_using_array::run();
+    prob_1::run();
 }
