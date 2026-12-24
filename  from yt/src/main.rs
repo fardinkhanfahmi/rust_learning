@@ -42,7 +42,9 @@
 // mod option_enum;
 // mod enum_error_handling;
 // mod prob_4_enum_using_array;
-mod prob_1;
+// mod prob_1;
+use auth_service::authenticate;
+use auth_service::auth_utils::models::Credentials;
 fn main() {
     //guessing_game::run();
     //guessing_game_practise::run();
@@ -88,4 +90,9 @@ fn main() {
     // enum_error_handling::run();
     // prob_4_enum_using_array::run();
     // prob_1::run();
+    let cred=Credentials{
+        username:String::from("fardin"),
+        password:String::from("1234"),
+    };
+    authenticate(cred);
 }
