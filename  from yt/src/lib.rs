@@ -24,6 +24,6 @@ pub mod models{
 }
 pub fn authenticate(cred:auth_utils::models:: Credentials){
 if let database::Status::CONNECTED=database::connect_to_database(){
-   auth_utils::login(cred);
+   auth_utils::login(cred);//
 }
 }
